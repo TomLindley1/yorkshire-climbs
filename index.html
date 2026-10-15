@@ -77,8 +77,8 @@ try {
 } catch(e) { doneSet = seedFromSpreadsheet(); }
 
 const map = L.map('map',{zoomControl:true}).setView([54.15,-1.45],8);
-L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png',
-  {attribution:'&copy; OpenStreetMap &copy; CARTO',maxZoom:19}).addTo(map);
+L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',
+  {attribution:'&copy; OpenStreetMap contributors',maxZoom:19}).addTo(map);
 
 const markers = {};
 let nearestId = null;
